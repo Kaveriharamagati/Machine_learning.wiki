@@ -24,4 +24,10 @@ b = input('Enter the value for b:\n')
 sum = float(a)/float(b)
 print("sum = ",sum)
 
-4.
+4.a = input('Enter the value for a:\n')
+b = input('Enter the value for b:\n')
+print (int(a) & int(b))
+print (int(a) | int(b))
+print (int(a) << 2)
+print (int(a) >> 2)
+
