@@ -1,0 +1,22 @@
+1.  tuple1 = ("Subbi")
+tuple2 = (1,2,3,4,5)
+print(tuple1)
+print(type(tuple1))
+print(tuple2)
+print(type(tuple2))
+tuple3 = tuple1 + tuple2
+print(tuple3)
+print(type(tuple3))
+
+2.tuple1 = ("hello","morning")
+list1=list(tuple1)
+print(tuple1)
+#print(append("kaveri"))
+#print(tuple1)
+
+3.tuple1 = ("hello","morning")
+list1=list(tuple1)
+print(list1)
+list1.append("Subbi")
+list1=list(tuple1)
+print(tuple1)
